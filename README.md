@@ -1,37 +1,52 @@
 # Hi, I'm Efrat Katz 👋
 
-I'm a third-year B.Sc. Computer Science student at The Open University of Israel, with a **91/100 GPA** and **Dean's List honors**.
+I'm a third-year Computer Science student at the Open University of Israel, with a **91/100 GPA and Dean's List honors**.
 
-I'm passionate about software engineering and cybersecurity, and I'm currently pursuing practical cybersecurity training at IPC College.
+I enjoy building software, solving algorithmic problems, and understanding how systems work. Alongside my degree, I'm expanding my knowledge of cybersecurity through practical training at IPC College.
 
-## Technical Skills
+I'm currently looking for a **Software Engineering student position or internship**, with a long-term interest in application security and secure software development.
 
-**Programming:** Java, TypeScript, JavaScript, Python, SQL
+## 🚀 Featured Projects
 
-**Web Development:** React, HTML, CSS, Tailwind CSS
+### SafeNews
+**BeSafe #4 Hackathon | QueenB × AppsFlyer**
 
-**Development Tools:** Git, GitHub, VS Code, Vercel, Vitest, React Testing Library
+A personalized news platform that allows readers to control how sensitive content is presented while maintaining transparency about changes.
 
-**Computer Science:** Object-Oriented Programming, Recursion, Algorithms, Relational Databases
+As part of a three-person team, I developed the frontend, implemented dynamic news feeds and category filtering, integrated AI-processed articles, and optimized data fetching to reduce redundant requests.
 
-## Featured Project
+**Technologies:** React, TypeScript, Vite, REST APIs
+
+[Live Demo](https://safenews-hackathon.onrender.com/) · [Source Code](https://github.com/SafeNews-Team/SafeNews) · [My Contributions](https://github.com/SafeNews-Team/SafeNews/commits?author=efrat1824)
+
+---
 
 ### Rubinstein Chess Club — Jerusalem
 
-A live website developed and maintained for a community chess club in Jerusalem.
+A live website I developed and maintain for a community chess club in Jerusalem.
 
-Built with React and TypeScript, featuring Hebrew RTL support, responsive layouts, multi-page navigation, and automated UI tests.
+Built a responsive, Hebrew RTL interface with multi-page navigation, tournament information, and automated UI tests.
 
-🌐 [Live Website](https://rubinstein-chess-jerusalem.org.il/)
+**Technologies:** React, TypeScript, Tailwind CSS, Vitest, React Testing Library
 
-💻 [Source Code](https://github.com/efrat1824/rubinstein-chess-jerusalem)
+[Live Website](https://rubinstein-chess-jerusalem.org.il/) · [Source Code](https://github.com/efrat1824/rubinstein-chess-jerusalem)
 
-## Career Interests
+## 💻 Technical Skills
 
-I'm currently seeking student and internship opportunities in **Software Engineering, Security Software Development, and Cybersecurity**.
+| Category | Technologies |
+|----------|--------------|
+| Programming Languages | Java, Python, TypeScript, JavaScript, SQL |
+| Web Development | React, HTML, CSS, Tailwind CSS |
+| Development Tools | Git, GitHub, Vite, Vercel |
+| Testing | Vitest, React Testing Library |
+| Computer Science | Data Structures, Algorithms, OOP, Relational Databases |
 
-My long-term goal is to combine strong software engineering skills with cybersecurity expertise.
+## 📚 Currently Learning
 
-## Connect With Me
+- Systems programming in C
+- Cybersecurity and secure software development
+- Advanced problem-solving and algorithmic techniques
+
+## 📫 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/efrat-katz-cohen-089a813b6)
